@@ -20,7 +20,7 @@ msgstr ""
 
 #: ../src/lxrandr.c:87
 msgid "Laptop LCD Monitor"
-msgstr "Bärbar med LCD-skärm"
+msgstr "Bärbar dators LCD-skärm"
 
 #: ../src/lxrandr.c:89
 msgid "External VGA Monitor"
@@ -78,15 +78,15 @@ msgstr "Autostarta LXRandR"
 
 #: ../src/lxrandr.c:475
 msgid "Start xrandr with settings done in LXRandR"
-msgstr "Starta xrandr med ändringar gjorda i LXRandR"
+msgstr "Starta xrandr med inställningarna i LXRandR"
 
 #: ../src/lxrandr.c:519
 msgid ""
 "Is everything OK? Confirm within 15 seconds, otherwise previous state will "
 "be restored."
 msgstr ""
-"Fungerar allt som det ska? Bekräfta inom 15 sekunder annars kommer "
-"föregående inställning att återställas."
+"Fungerar allt som det ska? Bekräfta inom 15 sekunder, annars återställs "
+"föregående inställningar."
 
 #: ../src/lxrandr.c:522
 msgid "_OK"
@@ -101,8 +101,8 @@ msgid ""
 "You cannot turn off all monitors. Otherwise, you will not be able to turn "
 "them on again since this tool is not accessible without monitor."
 msgstr ""
-"Du kan inte stänga av alla skärmar, då kan du inte sätta igång de igen "
-"eftersom du inte kan se det här verktyget."
+"Du kan inte stänga av alla skärmar. Då kan du inte använda verktyget för att"
+" slå på dem igen."
 
 #: ../src/lxrandr.c:673
 msgid "Configuration Saved"
@@ -137,11 +137,11 @@ msgstr "Placera extern skärm till höger om den bärbara datorns LCD-skärm"
 
 #: ../src/lxrandr.c:762
 msgid "Place external monitor above of laptop LCD"
-msgstr "Placera extern skärm ovanför en bärbara datorns LCD-skärm"
+msgstr "Placera den externa skärmen ovanför den bärbara datorns LCD-skärm"
 
 #: ../src/lxrandr.c:766
 msgid "Quick Options"
-msgstr "Korta alternativ"
+msgstr "Snabbalternativ"
 
 #: ../src/lxrandr.c:775
 msgid "Advanced"
@@ -150,8 +150,8 @@ msgstr "Avancerat"
 #: ../src/lxrandr.c:779
 msgid "The following monitor is detected:"
 msgid_plural "The following monitors are detected:"
-msgstr[0] "Följande skärm hittades:"
-msgstr[1] "Följande skärmar hittades:"
+msgstr[0] "Följande skärm identifierades:"
+msgstr[1] "Följande skärmar identifierades:"
 
 #: ../src/lxrandr.c:831
 msgid "Turn On"
