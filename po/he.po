@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-07-12 16:06+0200\n"
+"POT-Creation-Date: 2026-12-21 15:33+0100\n"
 "PO-Revision-Date: 2014-12-05 10:32+0000\n"
 "Last-Translator: system user <>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,81 +18,81 @@ msgstr ""
 "X-Generator: Pootle 2.7\n"
 "X-POOTLE-MTIME: 1410630615.000000\n"
 
-#: ../src/lxrandr.c:87
+#: ../src/lxrandr.c:90
 msgid "Laptop LCD Monitor"
 msgstr "צג LCD של מחשב נייד"
 
-#: ../src/lxrandr.c:89
+#: ../src/lxrandr.c:92
 msgid "External VGA Monitor"
 msgstr "צג VGA חיצוני"
 
-#: ../src/lxrandr.c:89
+#: ../src/lxrandr.c:92
 msgid "VGA Monitor"
 msgstr "צג VGA"
 
-#: ../src/lxrandr.c:91
+#: ../src/lxrandr.c:94
 msgid "External DVI Monitor"
 msgstr "צג DVI חיצוני"
 
-#: ../src/lxrandr.c:91
+#: ../src/lxrandr.c:94
 msgid "DVI Monitor"
 msgstr "צג DVI"
 
-#: ../src/lxrandr.c:93
+#: ../src/lxrandr.c:96
 msgid "TV"
 msgstr "טלויזיה"
 
-#: ../src/lxrandr.c:95
+#: ../src/lxrandr.c:98
 msgid "Default Monitor"
 msgstr "צג בררת המחדל"
 
-#: ../src/lxrandr.c:254 ../src/lxrandr.c:265 ../src/lxrandr.c:891
-#: ../src/lxrandr.c:893
+#: ../src/lxrandr.c:321 ../src/lxrandr.c:332 ../src/lxrandr.c:986
+#: ../src/lxrandr.c:988
 msgid "Auto"
 msgstr "אוטומטי"
 
 #. TRANSLATORS: Replace mw string with your names, one name per line.
-#: ../src/lxrandr.c:293
+#: ../src/lxrandr.c:360
 msgid "translator-credits"
 msgstr ""
 "ירון שהרבני <sh.yaron@gmail.com>\n"
 "ליאל פרידמן <lielft@gmail.com>"
 
-#: ../src/lxrandr.c:301
+#: ../src/lxrandr.c:369 ../src/lxrandr.c:371
 msgid "LXRandR"
 msgstr "תוכנת הצגים LXRandR"
 
-#: ../src/lxrandr.c:304
+#: ../src/lxrandr.c:375
 msgid "Copyright (C) 2008-2025"
 msgstr "כל הזכויות שמורות (C) ‏2008‏-2025"
 
-#: ../src/lxrandr.c:305
+#: ../src/lxrandr.c:376
 msgid "Monitor configuration tool for LXDE"
 msgstr "כלי לתצורת צגים עבור LXDE"
 
-#: ../src/lxrandr.c:474
+#: ../src/lxrandr.c:552
 msgid "LXRandR autostart"
 msgstr "הפעלת אוטומטית של LXRandR"
 
-#: ../src/lxrandr.c:475
+#: ../src/lxrandr.c:553
 msgid "Start xrandr with settings done in LXRandR"
 msgstr "הפעלת xrandr עם ההגדרות שהוגדרו ל־LXRandR"
 
-#: ../src/lxrandr.c:519
+#: ../src/lxrandr.c:599
 msgid ""
 "Is everything OK? Confirm within 15 seconds, otherwise previous state will "
 "be restored."
 msgstr "האם הכול בסדר? יש לאשר בתוך 15 שניות, אחרת ישוחזר המצב הקודם."
 
-#: ../src/lxrandr.c:522
+#: ../src/lxrandr.c:602
 msgid "_OK"
 msgstr "_אישור"
 
-#: ../src/lxrandr.c:523
+#: ../src/lxrandr.c:603
 msgid "_Abort"
 msgstr "_ביטול"
 
-#: ../src/lxrandr.c:652
+#: ../src/lxrandr.c:733
 msgid ""
 "You cannot turn off all monitors. Otherwise, you will not be able to turn "
 "them on again since this tool is not accessible without monitor."
@@ -100,85 +100,89 @@ msgstr ""
 "אי אפשר לכבות את כל הצגים. במצב שכזה, לא תהיה לך אפשרות להפעיל אותם בחזרה "
 "כיוון שכלי זה אינו נגיש ללא צג."
 
-#: ../src/lxrandr.c:673
+#: ../src/lxrandr.c:754
 msgid "Configuration Saved"
 msgstr "התצורה נשמרה"
 
-#: ../src/lxrandr.c:701
+#: ../src/lxrandr.c:783
+msgid "This program can only be used under X11."
+msgstr ""
+
+#: ../src/lxrandr.c:796
 msgid "Unable to get monitor information!"
 msgstr "לא ניתן לאחזר את נתוני הצג!"
 
-#: ../src/lxrandr.c:707
+#: ../src/lxrandr.c:802
 msgid "Display Settings"
 msgstr "הגדרות תצוגה"
 
-#: ../src/lxrandr.c:742
+#: ../src/lxrandr.c:837
 msgid "Show the same screen on both laptop LCD and external monitor"
 msgstr "אותה התצוגה תופיע גם ב־LCD של המחשב הנייד וגם בצג החיצוני"
 
-#: ../src/lxrandr.c:747
+#: ../src/lxrandr.c:842
 msgid "Turn off laptop LCD and use external monitor only"
 msgstr "כיבוי ה־LCD של המחשב הנייד ושימוש בצג החיצוני בלבד"
 
-#: ../src/lxrandr.c:752
+#: ../src/lxrandr.c:847
 msgid "Turn off external monitor and use laptop LCD only"
 msgstr "כיבוי הצג החיצוני ושימוש ב־LCD בלבד"
 
-#: ../src/lxrandr.c:757
+#: ../src/lxrandr.c:852
 msgid "Place external monitor to the right of laptop LCD"
 msgstr "הצבת צג חיצוני לימין צג המחשב הנייד"
 
-#: ../src/lxrandr.c:762
+#: ../src/lxrandr.c:857
 msgid "Place external monitor above of laptop LCD"
 msgstr "הצבת צג חיצוני מעל צג המחשב הנייד"
 
-#: ../src/lxrandr.c:766
+#: ../src/lxrandr.c:861
 msgid "Quick Options"
 msgstr "אפשרויות מהירות"
 
-#: ../src/lxrandr.c:775
+#: ../src/lxrandr.c:870
 msgid "Advanced"
 msgstr "מתקדם"
 
-#: ../src/lxrandr.c:779
+#: ../src/lxrandr.c:874
 msgid "The following monitor is detected:"
 msgid_plural "The following monitors are detected:"
 msgstr[0] "אותר הצג הבא:"
 msgstr[1] "אותרו הצגים הבאים:"
 
-#: ../src/lxrandr.c:831
+#: ../src/lxrandr.c:926
 msgid "Turn On"
 msgstr "הפעלה"
 
-#: ../src/lxrandr.c:845
+#: ../src/lxrandr.c:940
 msgid "Position:"
 msgstr "מיקום:"
 
-#: ../src/lxrandr.c:849 ../src/lxrandr.c:857
+#: ../src/lxrandr.c:944 ../src/lxrandr.c:952
 msgid "Default"
 msgstr "בררת מחדל"
 
-#: ../src/lxrandr.c:850 ../src/lxrandr.c:858
+#: ../src/lxrandr.c:945 ../src/lxrandr.c:953
 msgid "On right"
 msgstr "לימין"
 
-#: ../src/lxrandr.c:851 ../src/lxrandr.c:859
+#: ../src/lxrandr.c:946 ../src/lxrandr.c:954
 msgid "Above"
 msgstr "מעל"
 
-#: ../src/lxrandr.c:852 ../src/lxrandr.c:860
+#: ../src/lxrandr.c:947 ../src/lxrandr.c:955
 msgid "On left"
 msgstr "לשמאל"
 
-#: ../src/lxrandr.c:853 ../src/lxrandr.c:861
+#: ../src/lxrandr.c:948 ../src/lxrandr.c:956
 msgid "Below"
 msgstr "מתחת"
 
-#: ../src/lxrandr.c:869
+#: ../src/lxrandr.c:964
 msgid "Resolution:"
 msgstr "רזולוציה:"
 
-#: ../src/lxrandr.c:880
+#: ../src/lxrandr.c:975
 msgid "Refresh Rate:"
 msgstr "קצב הרענון:"
 

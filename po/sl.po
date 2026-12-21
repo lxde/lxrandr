@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lxrandr\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-07-12 16:06+0200\n"
+"POT-Creation-Date: 2026-12-21 15:33+0100\n"
 "PO-Revision-Date: 2014-12-05 10:51+0000\n"
 "Last-Translator: system user <>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -19,82 +19,82 @@ msgstr ""
 "X-Generator: Pootle 2.7\n"
 "X-POOTLE-MTIME: 1410630615.000000\n"
 
-#: ../src/lxrandr.c:87
+#: ../src/lxrandr.c:90
 msgid "Laptop LCD Monitor"
 msgstr "Zaslon prenosnika"
 
-#: ../src/lxrandr.c:89
+#: ../src/lxrandr.c:92
 msgid "External VGA Monitor"
 msgstr "Zunanji zaslon VGA"
 
-#: ../src/lxrandr.c:89
+#: ../src/lxrandr.c:92
 #, fuzzy
 msgid "VGA Monitor"
 msgstr "Zunanji zaslon VGA"
 
-#: ../src/lxrandr.c:91
+#: ../src/lxrandr.c:94
 msgid "External DVI Monitor"
 msgstr "Zunanji zaslon DVI"
 
-#: ../src/lxrandr.c:91
+#: ../src/lxrandr.c:94
 #, fuzzy
 msgid "DVI Monitor"
 msgstr "Zunanji zaslon DVI"
 
-#: ../src/lxrandr.c:93
+#: ../src/lxrandr.c:96
 msgid "TV"
 msgstr "TV"
 
-#: ../src/lxrandr.c:95
+#: ../src/lxrandr.c:98
 msgid "Default Monitor"
 msgstr "Privzeti zaslon"
 
-#: ../src/lxrandr.c:254 ../src/lxrandr.c:265 ../src/lxrandr.c:891
-#: ../src/lxrandr.c:893
+#: ../src/lxrandr.c:321 ../src/lxrandr.c:332 ../src/lxrandr.c:986
+#: ../src/lxrandr.c:988
 msgid "Auto"
 msgstr "Samodejno"
 
 #. TRANSLATORS: Replace mw string with your names, one name per line.
-#: ../src/lxrandr.c:293
+#: ../src/lxrandr.c:360
 msgid "translator-credits"
 msgstr "Klemen Košir <klemen913@gmail.com>"
 
-#: ../src/lxrandr.c:301
+#: ../src/lxrandr.c:369 ../src/lxrandr.c:371
 msgid "LXRandR"
 msgstr "LXRandR"
 
-#: ../src/lxrandr.c:304
+#: ../src/lxrandr.c:375
 #, fuzzy
 msgid "Copyright (C) 2008-2025"
 msgstr "Avtorske pravice © 2008 - 2025"
 
-#: ../src/lxrandr.c:305
+#: ../src/lxrandr.c:376
 msgid "Monitor configuration tool for LXDE"
 msgstr "Orodje za nastavljanje zaslonov za LXDE"
 
-#: ../src/lxrandr.c:474
+#: ../src/lxrandr.c:552
 msgid "LXRandR autostart"
 msgstr "Samodejni zagon LXRandR"
 
-#: ../src/lxrandr.c:475
+#: ../src/lxrandr.c:553
 msgid "Start xrandr with settings done in LXRandR"
 msgstr "Zaženi XRandR z nastavitvami programa LXRandR"
 
-#: ../src/lxrandr.c:519
+#: ../src/lxrandr.c:599
 msgid ""
 "Is everything OK? Confirm within 15 seconds, otherwise previous state will "
 "be restored."
 msgstr ""
 
-#: ../src/lxrandr.c:522
+#: ../src/lxrandr.c:602
 msgid "_OK"
 msgstr ""
 
-#: ../src/lxrandr.c:523
+#: ../src/lxrandr.c:603
 msgid "_Abort"
 msgstr ""
 
-#: ../src/lxrandr.c:652
+#: ../src/lxrandr.c:733
 #, fuzzy
 msgid ""
 "You cannot turn off all monitors. Otherwise, you will not be able to turn "
@@ -103,49 +103,53 @@ msgstr ""
 "Vseh zaslonov ni mogoče izklopiti, saj je to orodje brez vklopljenega "
 "zaslona nedostopno."
 
-#: ../src/lxrandr.c:673
+#: ../src/lxrandr.c:754
 msgid "Configuration Saved"
 msgstr "Nastavitve so bile shranjene."
 
-#: ../src/lxrandr.c:701
+#: ../src/lxrandr.c:783
+msgid "This program can only be used under X11."
+msgstr ""
+
+#: ../src/lxrandr.c:796
 msgid "Unable to get monitor information!"
 msgstr "Podatkov o zaslonih ni mogoče pridobiti."
 
-#: ../src/lxrandr.c:707
+#: ../src/lxrandr.c:802
 msgid "Display Settings"
 msgstr "Nastavitve zaslonov"
 
-#: ../src/lxrandr.c:742
+#: ../src/lxrandr.c:837
 msgid "Show the same screen on both laptop LCD and external monitor"
 msgstr "Pokaži enako sliko na obeh zaslonih"
 
-#: ../src/lxrandr.c:747
+#: ../src/lxrandr.c:842
 msgid "Turn off laptop LCD and use external monitor only"
 msgstr "Izklopi zaslon prenosnika in uporabi le zunanji zaslon"
 
-#: ../src/lxrandr.c:752
+#: ../src/lxrandr.c:847
 msgid "Turn off external monitor and use laptop LCD only"
 msgstr "Izklopi zunanji zaslon in uporabi le zaslon prenosnika"
 
-#: ../src/lxrandr.c:757
+#: ../src/lxrandr.c:852
 #, fuzzy
 msgid "Place external monitor to the right of laptop LCD"
 msgstr "Izklopi zunanji zaslon in uporabi le zaslon prenosnika"
 
-#: ../src/lxrandr.c:762
+#: ../src/lxrandr.c:857
 #, fuzzy
 msgid "Place external monitor above of laptop LCD"
 msgstr "Izklopi zunanji zaslon in uporabi le zaslon prenosnika"
 
-#: ../src/lxrandr.c:766
+#: ../src/lxrandr.c:861
 msgid "Quick Options"
 msgstr "Hitre nastavitve"
 
-#: ../src/lxrandr.c:775
+#: ../src/lxrandr.c:870
 msgid "Advanced"
 msgstr "Napredno"
 
-#: ../src/lxrandr.c:779
+#: ../src/lxrandr.c:874
 msgid "The following monitor is detected:"
 msgid_plural "The following monitors are detected:"
 msgstr[0] "Zaznani zasloni:"
@@ -153,41 +157,41 @@ msgstr[1] "Zaznani zasloni:"
 msgstr[2] "Zaznani zasloni:"
 msgstr[3] "Zaznani zasloni:"
 
-#: ../src/lxrandr.c:831
+#: ../src/lxrandr.c:926
 msgid "Turn On"
 msgstr "Vklopi"
 
-#: ../src/lxrandr.c:845
+#: ../src/lxrandr.c:940
 #, fuzzy
 msgid "Position:"
 msgstr "Ločljivost:"
 
-#: ../src/lxrandr.c:849 ../src/lxrandr.c:857
+#: ../src/lxrandr.c:944 ../src/lxrandr.c:952
 #, fuzzy
 msgid "Default"
 msgstr "Privzeti zaslon"
 
-#: ../src/lxrandr.c:850 ../src/lxrandr.c:858
+#: ../src/lxrandr.c:945 ../src/lxrandr.c:953
 msgid "On right"
 msgstr ""
 
-#: ../src/lxrandr.c:851 ../src/lxrandr.c:859
+#: ../src/lxrandr.c:946 ../src/lxrandr.c:954
 msgid "Above"
 msgstr ""
 
-#: ../src/lxrandr.c:852 ../src/lxrandr.c:860
+#: ../src/lxrandr.c:947 ../src/lxrandr.c:955
 msgid "On left"
 msgstr ""
 
-#: ../src/lxrandr.c:853 ../src/lxrandr.c:861
+#: ../src/lxrandr.c:948 ../src/lxrandr.c:956
 msgid "Below"
 msgstr ""
 
-#: ../src/lxrandr.c:869
+#: ../src/lxrandr.c:964
 msgid "Resolution:"
 msgstr "Ločljivost:"
 
-#: ../src/lxrandr.c:880
+#: ../src/lxrandr.c:975
 msgid "Refresh Rate:"
 msgstr "Hitrost osveževanja:"
 

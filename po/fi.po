@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lxrandr\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-07-12 16:06+0200\n"
+"POT-Creation-Date: 2026-12-21 15:33+0100\n"
 "PO-Revision-Date: 2015-05-09 19:35+0000\n"
 "Last-Translator: Juhani Numminen <juhaninumminen0@gmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,67 +18,67 @@ msgstr ""
 "X-Generator: Pootle 2.7\n"
 "X-POOTLE-MTIME: 1410630615.000000\n"
 
-#: ../src/lxrandr.c:87
+#: ../src/lxrandr.c:90
 msgid "Laptop LCD Monitor"
 msgstr "Kannettavan tietokoneen LCD-näyttö"
 
-#: ../src/lxrandr.c:89
+#: ../src/lxrandr.c:92
 msgid "External VGA Monitor"
 msgstr "Ulkoinen VGA-näyttö"
 
-#: ../src/lxrandr.c:89
+#: ../src/lxrandr.c:92
 msgid "VGA Monitor"
 msgstr "VGA-näyttö"
 
-#: ../src/lxrandr.c:91
+#: ../src/lxrandr.c:94
 msgid "External DVI Monitor"
 msgstr "Ulkoinen DVI-näyttö"
 
-#: ../src/lxrandr.c:91
+#: ../src/lxrandr.c:94
 msgid "DVI Monitor"
 msgstr "DVI-näyttö"
 
-#: ../src/lxrandr.c:93
+#: ../src/lxrandr.c:96
 msgid "TV"
 msgstr "TV"
 
-#: ../src/lxrandr.c:95
+#: ../src/lxrandr.c:98
 msgid "Default Monitor"
 msgstr "Oletusnäyttö"
 
-#: ../src/lxrandr.c:254 ../src/lxrandr.c:265 ../src/lxrandr.c:891
-#: ../src/lxrandr.c:893
+#: ../src/lxrandr.c:321 ../src/lxrandr.c:332 ../src/lxrandr.c:986
+#: ../src/lxrandr.c:988
 msgid "Auto"
 msgstr "Automaattinen"
 
 #. TRANSLATORS: Replace mw string with your names, one name per line.
-#: ../src/lxrandr.c:293
+#: ../src/lxrandr.c:360
 msgid "translator-credits"
 msgstr ""
 "Elias Julkunen <elias.julkunen@gmail.com>, 2008–2010\n"
 "Juhani Numminen <juhaninumminen0@gmail.com>, 2015"
 
-#: ../src/lxrandr.c:301
+#: ../src/lxrandr.c:369 ../src/lxrandr.c:371
 msgid "LXRandR"
 msgstr "LXRandR"
 
-#: ../src/lxrandr.c:304
+#: ../src/lxrandr.c:375
 msgid "Copyright (C) 2008-2025"
 msgstr "Copyright (C) 2008–2025"
 
-#: ../src/lxrandr.c:305
+#: ../src/lxrandr.c:376
 msgid "Monitor configuration tool for LXDE"
 msgstr "LXDE:n näyttöasetusohjelma"
 
-#: ../src/lxrandr.c:474
+#: ../src/lxrandr.c:552
 msgid "LXRandR autostart"
 msgstr "LXRandRin automaattikäynnistys"
 
-#: ../src/lxrandr.c:475
+#: ../src/lxrandr.c:553
 msgid "Start xrandr with settings done in LXRandR"
 msgstr "Käynnistä xrandr LXRandR:in asetuksilla"
 
-#: ../src/lxrandr.c:519
+#: ../src/lxrandr.c:599
 msgid ""
 "Is everything OK? Confirm within 15 seconds, otherwise previous state will "
 "be restored."
@@ -86,15 +86,15 @@ msgstr ""
 "Ovatko asetukset sopivat? Hyväksy muutokset 15 sekunnin kuluessa, tai odota, "
 "että edelliset asetukset palautetaan."
 
-#: ../src/lxrandr.c:522
+#: ../src/lxrandr.c:602
 msgid "_OK"
 msgstr "_OK"
 
-#: ../src/lxrandr.c:523
+#: ../src/lxrandr.c:603
 msgid "_Abort"
 msgstr "_Peruuta"
 
-#: ../src/lxrandr.c:652
+#: ../src/lxrandr.c:733
 msgid ""
 "You cannot turn off all monitors. Otherwise, you will not be able to turn "
 "them on again since this tool is not accessible without monitor."
@@ -102,89 +102,93 @@ msgstr ""
 "Kaikkia näyttölaitteita ei voi poistaa käytöstä. Niitä ei saisi enää "
 "käyttöön, sillä tätä työkalua ei voi käyttää ilman näyttölaitetta."
 
-#: ../src/lxrandr.c:673
+#: ../src/lxrandr.c:754
 msgid "Configuration Saved"
 msgstr "Asetukset tallennettu"
 
-#: ../src/lxrandr.c:701
+#: ../src/lxrandr.c:783
+msgid "This program can only be used under X11."
+msgstr ""
+
+#: ../src/lxrandr.c:796
 msgid "Unable to get monitor information!"
 msgstr "Näytön tietojen lukeminen epäonnistui!"
 
-#: ../src/lxrandr.c:707
+#: ../src/lxrandr.c:802
 msgid "Display Settings"
 msgstr "Näytön asetukset"
 
-#: ../src/lxrandr.c:742
+#: ../src/lxrandr.c:837
 msgid "Show the same screen on both laptop LCD and external monitor"
 msgstr ""
 "Näytä sama kuva kannettavan tietokoneen näytöllä ja ulkoisella näytöllä"
 
-#: ../src/lxrandr.c:747
+#: ../src/lxrandr.c:842
 msgid "Turn off laptop LCD and use external monitor only"
 msgstr ""
 "Kytke kannettavan tietokoneen näyttö pois päältä ja käytä vain ulkoista "
 "näyttöä"
 
-#: ../src/lxrandr.c:752
+#: ../src/lxrandr.c:847
 msgid "Turn off external monitor and use laptop LCD only"
 msgstr ""
 "Kytke ulkoinen näyttö pois päältä ja käytä ainoastaan kannettavan näyttöä"
 
-#: ../src/lxrandr.c:757
+#: ../src/lxrandr.c:852
 msgid "Place external monitor to the right of laptop LCD"
 msgstr "Aseta ulkoinen näyttö kannettavan näytön oikealle puolelle"
 
-#: ../src/lxrandr.c:762
+#: ../src/lxrandr.c:857
 msgid "Place external monitor above of laptop LCD"
 msgstr "Aseta ulkoinen näyttö kannettavan näytön yläpuolelle"
 
-#: ../src/lxrandr.c:766
+#: ../src/lxrandr.c:861
 msgid "Quick Options"
 msgstr "Pika-asetukset"
 
-#: ../src/lxrandr.c:775
+#: ../src/lxrandr.c:870
 msgid "Advanced"
 msgstr "Lisäasetukset"
 
-#: ../src/lxrandr.c:779
+#: ../src/lxrandr.c:874
 msgid "The following monitor is detected:"
 msgid_plural "The following monitors are detected:"
 msgstr[0] "Seuraava näyttö havaittiin:"
 msgstr[1] "Seuraavat näytöt havaittiin:"
 
-#: ../src/lxrandr.c:831
+#: ../src/lxrandr.c:926
 msgid "Turn On"
 msgstr "Kytke päälle"
 
-#: ../src/lxrandr.c:845
+#: ../src/lxrandr.c:940
 msgid "Position:"
 msgstr "Sijainti:"
 
-#: ../src/lxrandr.c:849 ../src/lxrandr.c:857
+#: ../src/lxrandr.c:944 ../src/lxrandr.c:952
 msgid "Default"
 msgstr "Oletus"
 
-#: ../src/lxrandr.c:850 ../src/lxrandr.c:858
+#: ../src/lxrandr.c:945 ../src/lxrandr.c:953
 msgid "On right"
 msgstr "Oikealla"
 
-#: ../src/lxrandr.c:851 ../src/lxrandr.c:859
+#: ../src/lxrandr.c:946 ../src/lxrandr.c:954
 msgid "Above"
 msgstr "Yllä"
 
-#: ../src/lxrandr.c:852 ../src/lxrandr.c:860
+#: ../src/lxrandr.c:947 ../src/lxrandr.c:955
 msgid "On left"
 msgstr "Vasemmalla"
 
-#: ../src/lxrandr.c:853 ../src/lxrandr.c:861
+#: ../src/lxrandr.c:948 ../src/lxrandr.c:956
 msgid "Below"
 msgstr "Alla"
 
-#: ../src/lxrandr.c:869
+#: ../src/lxrandr.c:964
 msgid "Resolution:"
 msgstr "Tarkkuus:"
 
-#: ../src/lxrandr.c:880
+#: ../src/lxrandr.c:975
 msgid "Refresh Rate:"
 msgstr "Virkistystaajuus:"
 
