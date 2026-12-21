@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lxrandr\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-07-12 16:06+0200\n"
-"PO-Revision-Date: 2023-07-21 17:04+0200\n"
+"POT-Creation-Date: 2026-12-21 15:33+0100\n"
+"PO-Revision-Date: 2026-12-21 15:38+0100\n"
 "Last-Translator: Ingo Brückl <ib@wupperonline.de>\n"
 "Language-Team: German <LL@li.org>\n"
 "Language: de\n"
@@ -16,68 +16,68 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: ../src/lxrandr.c:87
+#: ../src/lxrandr.c:90
 msgid "Laptop LCD Monitor"
 msgstr "Laptop-Bildschirm"
 
-#: ../src/lxrandr.c:89
+#: ../src/lxrandr.c:92
 msgid "External VGA Monitor"
 msgstr "Externer VGA-Monitor"
 
-#: ../src/lxrandr.c:89
+#: ../src/lxrandr.c:92
 msgid "VGA Monitor"
 msgstr "VGA-Monitor"
 
-#: ../src/lxrandr.c:91
+#: ../src/lxrandr.c:94
 msgid "External DVI Monitor"
 msgstr "Externer DVI-Monitor"
 
-#: ../src/lxrandr.c:91
+#: ../src/lxrandr.c:94
 msgid "DVI Monitor"
 msgstr "DVI-Monitor"
 
-#: ../src/lxrandr.c:93
+#: ../src/lxrandr.c:96
 msgid "TV"
 msgstr "TV"
 
-#: ../src/lxrandr.c:95
+#: ../src/lxrandr.c:98
 msgid "Default Monitor"
 msgstr "Standard-Monitor"
 
-#: ../src/lxrandr.c:254 ../src/lxrandr.c:265 ../src/lxrandr.c:891
-#: ../src/lxrandr.c:893
+#: ../src/lxrandr.c:321 ../src/lxrandr.c:332 ../src/lxrandr.c:986
+#: ../src/lxrandr.c:988
 msgid "Auto"
 msgstr "Automatisch"
 
 #. TRANSLATORS: Replace mw string with your names, one name per line.
-#: ../src/lxrandr.c:293
+#: ../src/lxrandr.c:360
 msgid "translator-credits"
 msgstr ""
 "Mario Blättermann <mario.blaettermann@t-online.de>\n"
 "Lutz Thuns <lthuns@opensuse.org>\n"
 "Ingo Brückl"
 
-#: ../src/lxrandr.c:301
+#: ../src/lxrandr.c:369 ../src/lxrandr.c:371
 msgid "LXRandR"
 msgstr "LXRandR"
 
-#: ../src/lxrandr.c:304
+#: ../src/lxrandr.c:375
 msgid "Copyright (C) 2008-2025"
 msgstr "Copyright © 2008–2025"
 
-#: ../src/lxrandr.c:305
+#: ../src/lxrandr.c:376
 msgid "Monitor configuration tool for LXDE"
 msgstr "Monitor-Konfigurator für LXDE"
 
-#: ../src/lxrandr.c:474
+#: ../src/lxrandr.c:552
 msgid "LXRandR autostart"
 msgstr "LXRandR-Autostart"
 
-#: ../src/lxrandr.c:475
+#: ../src/lxrandr.c:553
 msgid "Start xrandr with settings done in LXRandR"
 msgstr "Xrandr mit den in LXRandR vorgenommenen Einstellungen starten"
 
-#: ../src/lxrandr.c:519
+#: ../src/lxrandr.c:599
 msgid ""
 "Is everything OK? Confirm within 15 seconds, otherwise previous state will "
 "be restored."
@@ -87,15 +87,15 @@ msgstr ""
 "Bestätigen Sie bitte innerhalb von 15 Sekunden,\n"
 "oder der vorherige Zustand wird wiederhergestellt."
 
-#: ../src/lxrandr.c:522
+#: ../src/lxrandr.c:602
 msgid "_OK"
 msgstr "_OK"
 
-#: ../src/lxrandr.c:523
+#: ../src/lxrandr.c:603
 msgid "_Abort"
 msgstr "_Abbruch"
 
-#: ../src/lxrandr.c:652
+#: ../src/lxrandr.c:733
 msgid ""
 "You cannot turn off all monitors. Otherwise, you will not be able to turn "
 "them on again since this tool is not accessible without monitor."
@@ -104,85 +104,89 @@ msgstr ""
 "möglich, diese wieder einzuschalten. Dieses Programm kann ohne Monitor nicht "
 "mehr bedient werden."
 
-#: ../src/lxrandr.c:673
+#: ../src/lxrandr.c:754
 msgid "Configuration Saved"
 msgstr "Die Einstellungen wurden gespeichert."
 
-#: ../src/lxrandr.c:701
+#: ../src/lxrandr.c:783
+msgid "This program can only be used under X11."
+msgstr "Dieses Programm kann nur unter X11 genutzt werden."
+
+#: ../src/lxrandr.c:796
 msgid "Unable to get monitor information!"
 msgstr "Keine Monitor-Informationen verfügbar!"
 
-#: ../src/lxrandr.c:707
+#: ../src/lxrandr.c:802
 msgid "Display Settings"
 msgstr "Bildschirm-Einstellungen"
 
-#: ../src/lxrandr.c:742
+#: ../src/lxrandr.c:837
 msgid "Show the same screen on both laptop LCD and external monitor"
 msgstr "Gleiche Anzeige auf dem Laptop und dem externen Monitor"
 
-#: ../src/lxrandr.c:747
+#: ../src/lxrandr.c:842
 msgid "Turn off laptop LCD and use external monitor only"
 msgstr "Anzeige nur auf dem externen Monitor"
 
-#: ../src/lxrandr.c:752
+#: ../src/lxrandr.c:847
 msgid "Turn off external monitor and use laptop LCD only"
 msgstr "Anzeige nur auf dem Laptop"
 
-#: ../src/lxrandr.c:757
+#: ../src/lxrandr.c:852
 msgid "Place external monitor to the right of laptop LCD"
 msgstr "Anzeige des externen Monitors rechts neben dem Laptop-Bildschirm"
 
-#: ../src/lxrandr.c:762
+#: ../src/lxrandr.c:857
 msgid "Place external monitor above of laptop LCD"
 msgstr "Anzeige des externen Monitors über dem Laptop-Bildschirm"
 
-#: ../src/lxrandr.c:766
+#: ../src/lxrandr.c:861
 msgid "Quick Options"
 msgstr "Einfach"
 
-#: ../src/lxrandr.c:775
+#: ../src/lxrandr.c:870
 msgid "Advanced"
 msgstr "Erweitert"
 
-#: ../src/lxrandr.c:779
+#: ../src/lxrandr.c:874
 msgid "The following monitor is detected:"
 msgid_plural "The following monitors are detected:"
 msgstr[0] "Der folgende Monitor wurde erkannt:"
 msgstr[1] "Die folgenden Monitore wurden erkannt:"
 
-#: ../src/lxrandr.c:831
+#: ../src/lxrandr.c:926
 msgid "Turn On"
 msgstr "Einschalten"
 
-#: ../src/lxrandr.c:845
+#: ../src/lxrandr.c:940
 msgid "Position:"
 msgstr "Anordnung:"
 
-#: ../src/lxrandr.c:849 ../src/lxrandr.c:857
+#: ../src/lxrandr.c:944 ../src/lxrandr.c:952
 msgid "Default"
 msgstr "Gleich"
 
-#: ../src/lxrandr.c:850 ../src/lxrandr.c:858
+#: ../src/lxrandr.c:945 ../src/lxrandr.c:953
 msgid "On right"
 msgstr "Rechts"
 
-#: ../src/lxrandr.c:851 ../src/lxrandr.c:859
+#: ../src/lxrandr.c:946 ../src/lxrandr.c:954
 msgid "Above"
 msgstr "Oben"
 
-#: ../src/lxrandr.c:852 ../src/lxrandr.c:860
+#: ../src/lxrandr.c:947 ../src/lxrandr.c:955
 msgid "On left"
 msgstr "Links"
 
-#: ../src/lxrandr.c:853 ../src/lxrandr.c:861
+#: ../src/lxrandr.c:948 ../src/lxrandr.c:956
 msgid "Below"
 msgstr "Unten"
 
-#: ../src/lxrandr.c:869
+#: ../src/lxrandr.c:964
 msgid "Resolution:"
 msgstr "Auflösung:"
 
-#: ../src/lxrandr.c:880
+#: ../src/lxrandr.c:975
 msgid "Refresh Rate:"
 msgstr "Bildwiederholfrequenz:"
 
